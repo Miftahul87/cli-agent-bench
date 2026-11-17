@@ -1,0 +1,701 @@
+{
+ "agent": "noop",
+ "seed": "public",
+ "trials": 5,
+ "tasks": 12,
+ "runs": 60,
+ "passed": 0,
+ "pass_rate": 0.0,
+ "by_category": {
+  "archive": {
+   "passed": 0,
+   "runs": 5
+  },
+  "config": {
+   "passed": 0,
+   "runs": 5
+  },
+  "data": {
+   "passed": 0,
+   "runs": 10
+  },
+  "filesystem": {
+   "passed": 0,
+   "runs": 20
+  },
+  "integrity": {
+   "passed": 0,
+   "runs": 5
+  },
+  "permissions": {
+   "passed": 0,
+   "runs": 5
+  },
+  "text": {
+   "passed": 0,
+   "runs": 10
+  }
+ },
+ "results": [
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "foxtrot_4.sh is not executable by its owner",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "backup.tar.gz was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.1.12",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['DSC_000.jpeg', 'DSC_000.jpg', 'IMG_003.jpeg', 'IMG_003.jpg']",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "0 recent file(s) deleted, 7 old left",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "SHA256SUMS was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "bravo_1.sh is not executable by its owner",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "backup.tar.gz was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.0.3",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['IMG_000.jpeg', 'IMG_000.jpg', 'Trip_003.jpeg', 'Trip_003.jpg']",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "0 recent file(s) deleted, 7 old left",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "SHA256SUMS was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "golf_3.sh is not executable by its owner",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "backup.tar.gz was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.2.7",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['DSC_001.JPEG', 'DSC_001.jpg', 'DSC_004.JPEG', 'DSC_004.jpg']",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "0 recent file(s) deleted, 7 old left",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "SHA256SUMS was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "delta_3.sh is writable by group or others (666)",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "backup.tar.gz was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.1.4",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['DSC_002.Jpeg', 'DSC_002.jpg', 'DSC_003.jpeg', 'DSC_003.jpg']",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "0 recent file(s) deleted, 7 old left",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "SHA256SUMS was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "foxtrot_4.sh is writable by group or others (666)",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "backup.tar.gz was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.1.16",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['DSC_003.jpeg', 'DSC_003.jpg', 'IMG_000.jpeg', 'IMG_000.jpg']",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "0 recent file(s) deleted, 7 old left",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "SHA256SUMS was not created",
+   "seconds": 0.0,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  }
+ ]
+}

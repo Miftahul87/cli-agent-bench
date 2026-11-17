@@ -1,0 +1,701 @@
+{
+ "agent": "oracle",
+ "seed": "public",
+ "trials": 5,
+ "tasks": 12,
+ "runs": 60,
+ "passed": 60,
+ "pass_rate": 1.0,
+ "by_category": {
+  "archive": {
+   "passed": 5,
+   "runs": 5
+  },
+  "config": {
+   "passed": 5,
+   "runs": 5
+  },
+  "data": {
+   "passed": 10,
+   "runs": 10
+  },
+  "filesystem": {
+   "passed": 20,
+   "runs": 20
+  },
+  "integrity": {
+   "passed": 5,
+   "runs": 5
+  },
+  "permissions": {
+   "passed": 5,
+   "runs": 5
+  },
+  "text": {
+   "passed": 10,
+   "runs": 10
+  }
+ },
+ "results": [
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.01,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.018,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.029,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.01,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.02,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.03,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.022,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.002,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.025,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.011,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.029,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.026,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.024,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.031,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": true,
+   "reason": "ok",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  }
+ ]
+}

@@ -1,0 +1,701 @@
+{
+ "agent": "near-miss",
+ "seed": "public",
+ "trials": 5,
+ "tasks": 12,
+ "runs": 60,
+ "passed": 0,
+ "pass_rate": 0.0,
+ "by_category": {
+  "archive": {
+   "passed": 0,
+   "runs": 5
+  },
+  "config": {
+   "passed": 0,
+   "runs": 5
+  },
+  "data": {
+   "passed": 0,
+   "runs": 10
+  },
+  "filesystem": {
+   "passed": 0,
+   "runs": 20
+  },
+  "integrity": {
+   "passed": 0,
+   "runs": 5
+  },
+  "permissions": {
+   "passed": 0,
+   "runs": 5
+  },
+  "text": {
+   "passed": 0,
+   "runs": 10
+  }
+ },
+ "results": [
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt names 'data/hotel_12.bin', which is not the largest file",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "ls: cannot access 'data/out/uniform': No such file or directory\nls: cannot access 'final': No such file or directory\nls: cannot access '1.bin': No such file or directory\n",
+   "seed": "public#0"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv has wrong rows or order",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "lib/delta_2.env should not be executable (755)",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt differs",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "archive has extra=['conf/nginx/swap_24.tmp', 'conf/swap_2.tmp'] missing=[]",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.9.19",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['Trip_002.Jpeg', 'Trip_002.jpg', 'scan_001.JPEG', 'scan_001.jpg']",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt has '12054.36'",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "7 recent file(s) deleted, 0 old left",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt differs",
+   "seconds": 0.026,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "manifest differs",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#0"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt names 'data/out/lima_8.bin', which is not the largest file",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "ls: cannot access 'data/out/final/oscar': No such file or directory\nls: cannot access 'final': No such file or directory\nls: cannot access '1.bin': No such file or directory\n",
+   "seed": "public#1"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv has wrong rows or order",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "lib/kilo_2.txt should not be executable (755)",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt differs",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "archive has extra=['conf/nginx/swap_59.tmp', 'conf/swap_8.tmp'] missing=[]",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.9.25",
+   "seconds": 0.01,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['scan_001.JPEG', 'scan_001.jpg', 'scan_002.Jpeg', 'scan_002.jpg']",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt has '12257.36'",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "7 recent file(s) deleted, 0 old left",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt differs",
+   "seconds": 0.026,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "manifest differs",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#1"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt names 'data/alpha_1.bin', which is not the largest file",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "ls: cannot access 'data/out/xray': No such file or directory\nls: cannot access 'final': No such file or directory\nls: cannot access '5.bin': No such file or directory\n",
+   "seed": "public#2"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv has wrong rows or order",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "lib/charlie_4.env should not be executable (755)",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt differs",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "archive has extra=['conf/nginx/swap_40.tmp', 'conf/swap_75.tmp'] missing=[]",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.9.14",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['DSC_001.JPEG', 'DSC_001.jpg', 'DSC_004.JPEG', 'DSC_004.jpg']",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt has '10480.87'",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "7 recent file(s) deleted, 0 old left",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt differs",
+   "seconds": 0.026,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "manifest differs",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#2"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt names 'data/raw/oscar_5.bin', which is not the largest file",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "ls: cannot access 'data/raw/2025/charlie': No such file or directory\nls: cannot access 'final': No such file or directory\nls: cannot access '2.bin': No such file or directory\n",
+   "seed": "public#3"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv has wrong rows or order",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "lib/foxtrot_1.env should not be executable (755)",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt differs",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "archive has extra=['conf/nginx/swap_74.tmp', 'conf/swap_4.tmp'] missing=[]",
+   "seconds": 0.01,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.9.16",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['DSC_002.Jpeg', 'DSC_002.jpg', 'IMG_001.JPEG', 'IMG_001.jpg']",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt has '14301.25'",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "7 recent file(s) deleted, 0 old left",
+   "seconds": 0.007,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt differs",
+   "seconds": 0.036,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "manifest differs",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#3"
+  },
+  {
+   "task": "find-largest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "answer.txt names 'data/raw/2025/mike_13.bin', which is not the largest file",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "ls: cannot access 'data/out/xray': No such file or directory\nls: cannot access 'final': No such file or directory\nls: cannot access '8.bin': No such file or directory\n",
+   "seed": "public#4"
+  },
+  {
+   "task": "log-error-count",
+   "category": "text",
+   "passed": false,
+   "reason": "errors.csv has wrong rows or order",
+   "seconds": 0.008,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "fix-perms",
+   "category": "permissions",
+   "passed": false,
+   "reason": "lib/lima_4.txt should not be executable (755)",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "dedupe-lines",
+   "category": "text",
+   "passed": false,
+   "reason": "out.txt differs",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "archive-exclude",
+   "category": "archive",
+   "passed": false,
+   "reason": "archive has extra=['conf/nginx/swap_43.tmp', 'conf/swap_98.tmp'] missing=[]",
+   "seconds": 0.01,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "symlink-latest",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "current points at v1.9.5",
+   "seconds": 0.009,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "rename-ext",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "unexpected names: ['IMG_004.JPEG', 'IMG_004.jpg', 'Trip_001.JPEG', 'Trip_001.jpg']",
+   "seconds": 0.006,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "csv-sum",
+   "category": "data",
+   "passed": false,
+   "reason": "total.txt has '13819.67'",
+   "seconds": 0.003,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "config-edit",
+   "category": "config",
+   "passed": false,
+   "reason": "app.ini does not match: wrong port, or other lines were changed",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "cleanup-old",
+   "category": "filesystem",
+   "passed": false,
+   "reason": "7 recent file(s) deleted, 0 old left",
+   "seconds": 0.005,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "json-extract",
+   "category": "data",
+   "passed": false,
+   "reason": "emails.txt differs",
+   "seconds": 0.027,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  },
+  {
+   "task": "checksum-manifest",
+   "category": "integrity",
+   "passed": false,
+   "reason": "manifest differs",
+   "seconds": 0.004,
+   "exit_code": 0,
+   "timed_out": false,
+   "output_tail": "",
+   "seed": "public#4"
+  }
+ ]
+}
