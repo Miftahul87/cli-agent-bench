@@ -1,5 +1,7 @@
 # cli-agent-bench
 
+[![ci](https://github.com/Miftahul87/cli-agent-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/Miftahul87/cli-agent-bench/actions/workflows/ci.yml)
+
 Command line tasks for coding agents, graded by the **end state of the
 filesystem** and not by the commands that were typed.
 
